@@ -1,0 +1,6 @@
+,Predicted Normal,Predicted DoS,Predicted Probe,Predicted R2L,Predicted U2R
+Actual Normal,9450,67,192,0,2
+Actual DoS,1693,5646,121,0,0
+Actual Probe,794,163,1464,0,0
+Actual R2L,2739,0,4,141,1
+Actual U2R,60,0,0,2,5

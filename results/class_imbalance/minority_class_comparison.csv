@@ -1,0 +1,6 @@
+Model,Baseline R2L,Class-Weighted R2L,Random Oversampling R2L,Baseline U2R,Class-Weighted U2R,Random Oversampling U2R
+Logistic Regression,0.03,0.36,0.3,0.34,0.14,0.13
+Decision Tree,0.14,0.04,0.04,0.37,0.2,0.08
+Random Forest,0.09,0.02,0.01,0.13,0.17,0.11
+Gradient Boosting,0.18,0.3,0.3,0.44,0.49,0.47
+XGBoost,0.16,0.28,0.24,0.2,0.36,0.37

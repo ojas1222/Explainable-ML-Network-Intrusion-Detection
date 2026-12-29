@@ -1,0 +1,6 @@
+Model,Baseline F1,Class-Weighted F1,Random Oversampling F1
+Logistic Regression,71.57,77.52,76.09
+Decision Tree,72.53,69.64,70.43
+Random Forest,70.04,70.12,69.19
+Gradient Boosting,73.9,76.61,76.66
+XGBoost,73.86,75.91,75.44

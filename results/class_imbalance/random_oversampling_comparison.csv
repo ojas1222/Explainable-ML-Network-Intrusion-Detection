@@ -1,0 +1,6 @@
+Model,Baseline F1,Random Oversampling F1,Improvement (%)
+Logistic Regression,71.57,76.09,4.52
+Decision Tree,72.53,70.43,-2.1
+Random Forest,70.04,69.19,-0.85
+Gradient Boosting,73.9,76.66,2.76
+XGBoost,73.86,75.44,1.58

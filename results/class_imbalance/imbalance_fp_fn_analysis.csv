@@ -1,0 +1,51 @@
+Model,Technique,Class,False Positives,False Negatives
+Logistic Regression,Class Weighted,Normal,3243,833
+Logistic Regression,Class Weighted,DoS,544,1266
+Logistic Regression,Class Weighted,Probe,435,380
+Logistic Regression,Class Weighted,R2L,91,2230
+Logistic Regression,Class Weighted,U2R,427,31
+Decision Tree,Class Weighted,Normal,4624,306
+Decision Tree,Class Weighted,DoS,232,1924
+Decision Tree,Class Weighted,Probe,850,753
+Decision Tree,Class Weighted,R2L,156,2825
+Decision Tree,Class Weighted,U2R,5,59
+Random Forest,Class Weighted,Normal,5171,268
+Random Forest,Class Weighted,DoS,233,1754
+Random Forest,Class Weighted,Probe,287,769
+Random Forest,Class Weighted,R2L,5,2851
+Random Forest,Class Weighted,U2R,6,60
+Gradient Boosting,Class Weighted,Normal,3922,307
+Gradient Boosting,Class Weighted,DoS,239,1346
+Gradient Boosting,Class Weighted,Probe,459,636
+Gradient Boosting,Class Weighted,R2L,49,2376
+Gradient Boosting,Class Weighted,U2R,31,35
+XGBoost,Class Weighted,Normal,4072,286
+XGBoost,Class Weighted,DoS,227,1527
+XGBoost,Class Weighted,Probe,492,550
+XGBoost,Class Weighted,R2L,17,2412
+XGBoost,Class Weighted,U2R,16,49
+Logistic Regression,Random Oversampling,Normal,3484,835
+Logistic Regression,Random Oversampling,DoS,546,1275
+Logistic Regression,Random Oversampling,Probe,402,503
+Logistic Regression,Random Oversampling,R2L,132,2348
+Logistic Regression,Random Oversampling,U2R,430,33
+Decision Tree,Random Oversampling,Normal,4441,282
+Decision Tree,Random Oversampling,DoS,238,1724
+Decision Tree,Random Oversampling,Probe,930,733
+Decision Tree,Random Oversampling,R2L,12,2826
+Decision Tree,Random Oversampling,U2R,8,64
+Random Forest,Random Oversampling,Normal,5412,261
+Random Forest,Random Oversampling,DoS,230,1720
+Random Forest,Random Oversampling,Probe,233,972
+Random Forest,Random Oversampling,R2L,4,2867
+Random Forest,Random Oversampling,U2R,4,63
+Gradient Boosting,Random Oversampling,Normal,3938,304
+Gradient Boosting,Random Oversampling,DoS,235,1354
+Gradient Boosting,Random Oversampling,Probe,447,636
+Gradient Boosting,Random Oversampling,R2L,44,2367
+Gradient Boosting,Random Oversampling,U2R,33,36
+XGBoost,Random Oversampling,Normal,4217,281
+XGBoost,Random Oversampling,DoS,226,1579
+XGBoost,Random Oversampling,Probe,401,476
+XGBoost,Random Oversampling,R2L,14,2486
+XGBoost,Random Oversampling,U2R,13,49
